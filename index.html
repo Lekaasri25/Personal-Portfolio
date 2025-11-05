@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LEKAASRI — Portfolio</title>
+  <meta name="description" content="LEKAASRI — portfolio and projects" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">LS</div>
+        <div class="brand-text">
+          <div class="brand-name">LEKAASRI</div>
+          <div class="brand-sub">Future-focused · AI Enthusiast</div>
+        </div>
+      </div>
+      <nav class="topnav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-card">
+        <div class="hero-inner">
+          <div class="hero-center">
+            <!-- Big intro block (first shown full, then fades) -->
+            <div id="initialIntro" class="initial-intro">
+              Hello, I’m <span class="initial-name">LEKAASRI.</span>
+            </div>
+
+            <!-- Typing area (shows after initial intro fades) -->
+            <div id="typeArea" class="type-area hidden" aria-live="polite">
+              <div class="type-large"><span id="typed"></span><span class="cursor">|</span></div>
+            </div>
+
+            <p class="hero-desc">
+              I aspire to create technology that learns, adapts, and makes life smarter — blending creativity, code, and the power of AI.
+            </p>
+
+            <div class="hero-links">
+              <a class="btn btn-primary" href="#projects">Projects</a>
+              <a class="btn btn-ghost" href="#contact">Contact</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="main">
+
+      <!-- ABOUT -->
+      <section class="card about" id="about">
+        <h2 class="section-title">About</h2>
+        <p>I’m a Computer Science student with a strong interest in Artificial Intelligence and problem-solving. I enjoy transforming ideas into efficient, purposeful applications that simplify learning and exploration. I value clean code, responsive design, and technology that feels natural to use.
+        </p>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="card" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-block">
+            <div class="skill-title">Java / OOP</div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+          </div>
+          <div class="skill-block">
+            <div class="skill-title">JavaScript & DOM</div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:86%"></div></div>
+          </div>
+          <div class="skill-block">
+            <div class="skill-title">HTML & CSS</div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+          </div>
+          <div class="skill-block">
+            <div class="skill-title">C / C++</div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="card" id="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-list">
+          <article class="project">
+            <h3>Memory Flip — Card Matching Game</h3>
+            <p class="muted">A matching game with smooth flip transitions and responsive touch controls.</p>
+            <div class="proj-meta">Tech: HTML · CSS · JavaScript</div>
+          </article>
+
+          <article class="project">
+            <h3>SmartAge — Exact Age Calculator</h3>
+            <p class="muted">Compute accurate years, months and days for any birth date with friendly validation and copy ability.</p>
+            <div class="proj-meta">Tech: JavaScript · HTML · CSS</div>
+          </article>
+
+          <article class="project">
+            <h3>JavaPad — Browser Editor</h3>
+            <p class="muted">A lightweight editor for experimenting with short Java snippets (simulated output for learning).</p>
+            <div class="proj-meta">Tech: Java · Frontend  · Backend</div>
+          </article>
+
+          <article class="project">
+            <h3>Personal Portfolio Site</h3>
+            <p class="muted">A portfolio emphasizing clarity, quick navigation, and a refined visual tone.</p>
+            <div class="proj-meta">Tech: HTML · CSS · JavaScript</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="card" id="experience">
+        <h2 class="section-title">Experience</h2>
+<div class="exp-list">
+  <div class="exp-item">
+    <div class="role">CSE Ambassador</div>
+    <p>
+      Represented the Computer Science department, guided peers, and coordinated
+      departmental events that encouraged learning and innovation.
+    </p>
+  </div>
+
+  <div class="exp-item">
+    <div class="role">Youth Red Cross Club - Master of Ceremony</div>
+    <p>
+      Hosted university-level events with confidence and creativity, ensuring
+      smooth event flow and audience engagement.
+    </p>
+  </div>
+
+  <div class="exp-item">
+    <div class="role">Creative Head (CSE Department)</div>
+    <p>
+      Led design and visual content creation for departmental activities,
+      blending technical knowledge with creative presentation.
+    </p>
+  </div>
+</div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="card contact-card" id="contact">
+        <h2 class="section-title">Contact</h2>
+        <p class="muted">Open to internships, projects, and mentorship conversations. Reach me via the links below.</p>
+
+        <div class="contact-grid">
+          <div class="contact-box">
+            <div class="cb-title">Email</div>
+            <a class="cb-link" href="mailto:lekaasayu06@gmail.com">lekaasayu06@gmail.com</a>
+          </div>
+
+          <div class="contact-box">
+            <div class="cb-title">LinkedIn</div>
+            <a class="cb-link" href="https://www.linkedin.com/in/lekaasri-u-a86b4b346?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">Visit my LinkedIn</a>
+          </div>
+
+          <div class="contact-box">
+            <div class="cb-title">GitHub</div>
+            <a class="cb-link" href="https://github.com/Lekaasri25" target="_blank" rel="noopener noreferrer">github.com/Lekaasri25</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+<footer>
+    <p>© 2025 Lekaasri Portfolio | Crafted with Passion and Precision.</p>
+  </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
